@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { LoadingOutlined } from "@ant-design/icons";
 import { Route, Routes, useLocation } from "react-router-dom";
 
+
 const PageNotFound = React.lazy(() => import("../PageNotFound/Index"));
 const LandingPage = React.lazy(() => import("./LandingPage/Index"));
 const About = React.lazy(() => import("./About/Index"));
@@ -15,6 +16,11 @@ import ScrollToTop from "../../components/utils/ScrollToTop";
 import AquaHeader from "../../components/layout/AquaHeader";
 
 const Index = () => {
+  const location = useLocation();
+
+
+
+
 
   return (
     <>

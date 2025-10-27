@@ -1,18 +1,24 @@
 import React, { useEffect } from 'react';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import '../../../animations.css';
 import FloatingContactButtons from '../Contact/Components/FloatingContactButtons';
 import Navbar from '../../../components/layout/Navbar';
+import useScrollAnimation from '../../../components/utils/useScrollAnimation';
 
 export default function Index() {
   useEffect(() => {
-    AOS.init({
-      duration: 800,
-      easing: 'ease-in-out',
-      once: true,
-      offset: 100
-    });
+    AOS.init({ duration: 1200, once: false });
+    AOS.refresh();
   }, []);
+
+  const [heroRef, heroVisible] = useScrollAnimation();
+  const [solutionRef, solutionVisible] = useScrollAnimation();
+  const [featuresRef, featuresVisible] = useScrollAnimation();
+  const [domesticRef, domesticVisible] = useScrollAnimation();
+  const [commercialRef, commercialVisible] = useScrollAnimation();
+  const [servicesRef, servicesVisible] = useScrollAnimation();
+  const [ctaRef, ctaVisible] = useScrollAnimation();
 
   return (
     <>
@@ -22,12 +28,12 @@ export default function Index() {
       {/* Products Landing Page Hero */}
       <section className="bg-gradient-to-br from-blue-600 to-teal-500 text-white py-20">
         <div className="max-w-6xl mx-auto px-6">
-          <nav className="text-sm mb-8 opacity-90" data-aos="fade-down">
+          <nav ref={heroRef} className={`text-sm mb-8 opacity-90 scroll-animate ${heroVisible ? 'visible' : ''}`}>
             <span>Home &gt; Products</span>
           </nav>
           <div className="text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6" data-aos="fade-up" data-aos-delay="200">Our Products</h1>
-            <p className="text-xl text-blue-100 mb-8" data-aos="fade-up" data-aos-delay="400">Comprehensive water treatment solutions for every need</p>
+            <h1 className={`text-5xl md:text-6xl font-bold mb-6 scroll-animate scroll-animate-delay-1 ${heroVisible ? 'visible' : ''}`}>Our Products</h1>
+            <p className={`text-xl text-blue-100 mb-8 scroll-animate scroll-animate-delay-2 ${heroVisible ? 'visible' : ''}`}>Comprehensive water treatment solutions for every need</p>
           </div>
         </div>
       </section>
@@ -35,24 +41,14 @@ export default function Index() {
       {/* Choose Your Solution */}
       <section className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-16" data-aos="fade-up">
+          <div ref={solutionRef} className={`text-center mb-16 scroll-animate ${solutionVisible ? 'visible' : ''}`} data-aos="fade-up">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Choose Your Solution</h2>
             <p className="text-lg text-gray-600">Select from our range of domestic, commercial, and industrial systems</p>
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Domestic Solutions Card */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-all duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="100">
-              <div className="mb-6 aspect-square overflow-hidden rounded-lg">
-                <img 
-                  src="https://dummy-testing123.s3.ap-south-1.amazonaws.com/docemetic.jpg" 
-                  alt="Home RO Filter System - Domestic Solutions" 
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
-                  onError={(e) => {
-                    e.target.src = "https://via.placeholder.com/300x300/3B82F6/FFFFFF?text=Domestic+RO";
-                  }}
-                />
-              </div>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-1 ${solutionVisible ? 'visible' : ''}`} data-aos="fade-up" data-aos-delay="100">
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Domestic Solutions</h3>
               <p className="text-blue-600 font-semibold mb-4">10-25 LPH Capacity</p>
               <p className="text-gray-600 text-sm mb-6">Perfect for homes and small families with advanced filtration technology</p>
@@ -62,17 +58,7 @@ export default function Index() {
             </div>
 
             {/* Commercial Systems Card */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-all duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="200">
-              <div className="mb-6 aspect-square overflow-hidden rounded-lg">
-                <img 
-                  src="https://dummy-testing123.s3.ap-south-1.amazonaws.com/co.jpg" 
-                  alt="RO Water Plant - Commercial Systems" 
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
-                  onError={(e) => {
-                    e.target.src = "https://via.placeholder.com/300x300/3B82F6/FFFFFF?text=Commercial+RO";
-                  }}
-                />
-              </div>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-2 ${solutionVisible ? 'visible' : ''}`} data-aos="fade-up" data-aos-delay="200">
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Commercial Systems</h3>
               <p className="text-blue-600 font-semibold mb-4">50-1000 LPH Capacity</p>
               <p className="text-gray-600 text-sm mb-6">Ideal for offices, restaurants, hotels, and institutional use</p>
@@ -82,17 +68,7 @@ export default function Index() {
             </div>
 
             {/* Industrial Plants Card */}
-            <div className="bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-all duration-300 hover:scale-105" data-aos="fade-up" data-aos-delay="300">
-              <div className="mb-6 aspect-square overflow-hidden rounded-lg">
-                <img 
-                  src="https://dummy-testing123.s3.ap-south-1.amazonaws.com/in.jpg" 
-                  alt="Industrial RO Water Plant - Industrial Solutions" 
-                  className="w-full h-full object-cover hover:scale-110 transition-transform duration-300"
-                  onError={(e) => {
-                    e.target.src = "https://via.placeholder.com/300x300/3B82F6/FFFFFF?text=Industrial+RO";
-                  }}
-                />
-              </div>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg border hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-3 ${solutionVisible ? 'visible' : ''}`} data-aos="fade-up" data-aos-delay="300">
               <h3 className="text-2xl font-bold text-gray-900 mb-2">Industrial Plants</h3>
               <p className="text-blue-600 font-semibold mb-4">500-10,000+ LPH Capacity</p>
               <p className="text-gray-600 text-sm mb-6">Large-scale water treatment for manufacturing and processing</p>
@@ -104,133 +80,56 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Comprehensive Water Treatment Services Section */}
-      <section className="py-20 bg-gray-50">
+      {/* Product Features */}
+      <section className="py-16 bg-gradient-to-br from-blue-50 via-teal-50 to-cyan-50">
         <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-16" data-aos="fade-up">
-            <span className="bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-4 inline-block">What We Offer</span>
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Comprehensive Water Treatment Services</h2>
-            <p className="text-lg text-gray-600">End-to-end solutions for all your water treatment needs</p>
+          <div ref={featuresRef} className={`text-center mb-16 scroll-animate ${featuresVisible ? 'visible' : ''}`}>
+            <span className="bg-gradient-to-r from-blue-600 to-teal-600 text-white px-4 py-2 rounded-full text-sm font-semibold">Advanced Technology</span>
+            <h2 className="text-3xl font-bold text-black mt-4">Premium Water Treatment Features</h2>
           </div>
           
-          {/* Service Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* Water Quality Testing Card */}
-            <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300" data-aos="fade-up" data-aos-delay="100">
-              <div className="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Water Quality Testing</h3>
-              <p className="text-gray-600 mb-6">Comprehensive analysis of your water quality with detailed reports</p>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">NABL certified testing</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Detailed analysis report</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Same-day results</span>
-                </li>
-              </ul>
-              <button className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center">
-                Request Testing
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7"/>
-                </svg>
-              </button>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className={`bg-gradient-to-br from-purple-500 via-purple-600 to-indigo-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 scroll-animate scroll-animate-delay-1 ${featuresVisible ? 'visible' : ''}`}>
+              <div className="text-4xl mb-4">💎</div>
+              <h4 className="font-bold text-white mb-3 text-xl">Multi-Stage Filtration</h4>
+              <p className="text-purple-100 text-sm leading-relaxed">RO + UV + UF + TDS controller for comprehensive purification</p>
             </div>
             
-            {/* Custom Design Card */}
-            <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300" data-aos="fade-up" data-aos-delay="200">
-              <div className="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12,2A3,3 0 0,1 15,5V11A3,3 0 0,1 12,14A3,3 0 0,1 9,11V5A3,3 0 0,1 12,2M19,11C19,14.53 16.39,17.44 13,17.93V21H11V17.93C7.61,17.44 5,14.53 5,11H7A5,5 0 0,0 12,16A5,5 0 0,0 17,11H19Z"/>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Custom Design</h3>
-              <p className="text-gray-600 mb-6">Tailored water treatment solutions designed for your specific needs</p>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Custom system design</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Technical drawings</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">3D visualization</span>
-                </li>
-              </ul>
-              <button className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center">
-                Book Consultation
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7"/>
-                </svg>
-              </button>
+            <div className="bg-gradient-to-br from-emerald-500 via-teal-600 to-cyan-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+              <div className="text-4xl mb-4">🔧</div>
+              <h4 className="font-bold text-white mb-3 text-xl">Smart Automation</h4>
+              <p className="text-emerald-100 text-sm leading-relaxed">Auto-flush, auto-on/off, and intelligent monitoring systems</p>
             </div>
             
-            {/* Installation Card */}
-            <div className="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300" data-aos="fade-up" data-aos-delay="300">
-              <div className="w-16 h-16 bg-blue-600 rounded-lg flex items-center justify-center mb-6">
-                <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
-                </svg>
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-3">Installation</h3>
-              <p className="text-gray-600 mb-6">Professional installation by certified technicians with quality assurance</p>
-              <ul className="space-y-3 mb-8">
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Certified technicians</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">Quality assurance</span>
-                </li>
-                <li className="flex items-center">
-                  <svg className="w-5 h-5 text-green-500 mr-3" fill="currentColor" viewBox="0 0 20 20">
-                    <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"/>
-                  </svg>
-                  <span className="text-gray-700">User training</span>
-                </li>
-              </ul>
-              <button className="w-full bg-blue-600 text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-700 transition-colors flex items-center justify-center">
-                Schedule Install
-                <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7"/>
-                </svg>
-              </button>
+            <div className="bg-gradient-to-br from-green-500 via-emerald-600 to-teal-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+              <div className="text-4xl mb-4">🌿</div>
+              <h4 className="font-bold text-white mb-3 text-xl">Energy Efficient</h4>
+              <p className="text-green-100 text-sm leading-relaxed">Low power consumption with eco-friendly design</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-amber-500 via-orange-600 to-red-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="400">
+              <div className="text-4xl mb-4">🏆</div>
+              <h4 className="font-bold text-white mb-3 text-xl">Premium Materials</h4>
+              <p className="text-amber-100 text-sm leading-relaxed">Food-grade plastics and SS 304/316 construction</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-blue-500 via-indigo-600 to-purple-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="500">
+              <div className="text-4xl mb-4">♻️</div>
+              <h4 className="font-bold text-white mb-3 text-xl">High Recovery</h4>
+              <p className="text-blue-100 text-sm leading-relaxed">Up to 50% water recovery with minimal wastage</p>
+            </div>
+            
+            <div className="bg-gradient-to-br from-rose-500 via-pink-600 to-purple-600 rounded-2xl p-8 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="600">
+              <div className="text-4xl mb-4">📅</div>
+              <h4 className="font-bold text-white mb-3 text-xl">Long Warranty</h4>
+              <p className="text-rose-100 text-sm leading-relaxed">Up to 5 years warranty on all products</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Domestic Solutions Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-16 bg-gray-50">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-16" data-aos="fade-up">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Domestic Solutions</h2>
@@ -433,46 +332,6 @@ export default function Index() {
                   ))}
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Advanced Technology & Standards */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-16" data-aos="fade-up">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Advanced Technology & Standards</h2>
-          </div>
-          
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            {[
-              { title: "Multi-Stage Filtration", desc: "RO + UV + UF + TDS controller for comprehensive purification", icon: "💎" },
-              { title: "Smart Automation", desc: "Auto-flush, auto-on/off, and intelligent monitoring systems", icon: "🔧" },
-              { title: "Energy Efficient", desc: "Low power consumption with eco-friendly design", icon: "🌿" },
-              { title: "Premium Materials", desc: "Food-grade plastics and SS 304/316 construction", icon: "🏆" },
-              { title: "High Recovery", desc: "Up to 50% water recovery with minimal wastage", icon: "♻️" },
-              { title: "Long Warranty", desc: "Up to 5 years warranty on all products", icon: "📅" }
-            ].map((feature, index) => (
-              <div key={index} className="bg-white rounded-2xl p-6 shadow-lg text-center" data-aos="fade-up" data-aos-delay={`${(index + 1) * 100}`}>
-                <div className="text-4xl mb-4">{feature.icon}</div>
-                <h4 className="font-bold text-gray-900 mb-2">{feature.title}</h4>
-                <p className="text-gray-600 text-sm">{feature.desc}</p>
-              </div>
-            ))}
-          </div>
-          
-          {/* Certifications Banner */}
-          <div className="bg-gradient-to-r from-blue-600 to-teal-500 text-white rounded-2xl p-8 text-center" data-aos="fade-up" data-aos-delay="700">
-            <h3 className="text-2xl font-bold mb-4">Certified Quality Standards</h3>
-            <p className="mb-6">All products certified by BIS, WHO, ISO, and NSF</p>
-            <div className="flex flex-wrap justify-center gap-4">
-              {['BIS Certified', 'WHO Standards', 'ISO 9001:2015', 'NSF Approved'].map((cert, index) => (
-                <div key={index} className="flex items-center bg-white/20 px-4 py-2 rounded-full">
-                  <span className="text-green-300 mr-2">✓</span>
-                  <span>{cert}</span>
-                </div>
-              ))}
             </div>
           </div>
         </div>
