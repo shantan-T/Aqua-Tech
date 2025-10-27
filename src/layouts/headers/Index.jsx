@@ -36,13 +36,7 @@ export default function Header() {
         <div className="flex justify-between items-center py-4">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <img src="https://dummy-testing123.s3.ap-south-1.amazonaws.com/1758698277689-Chakra%20Interior.png" alt="Logo" className="h-12" />
-            <span
-              className="font-bold text-xl"
-              style={{ color: theme.primary }}
-            >
-              CHAKRA INTERIORS
-            </span>
+            <img src="/aqua_logo_amazon.png" alt="Aqua Technologies Logo" className="h-12" />
           </div>
 
           {/* Desktop Menu */}

@@ -39,7 +39,7 @@ export default function Footer() {
     },
     { key: "plumbing", label: "Plumbing Services", path: "/services/plumbing" },
   ];
-const logo = "https://dummy-testing123.s3.ap-south-1.amazonaws.com/1758698277689-Chakra%20Interior.png"
+const logo = "https://user-gen-media-assets.s3.amazonaws.com/gemini_images/54033273-754e-4b5c-b9e0-02d02f6a09b0.png"
   return (
 <footer className="bg-[#111827] text-white pt-16 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -55,7 +55,7 @@ const logo = "https://dummy-testing123.s3.ap-south-1.amazonaws.com/1758698277689
               />
               <div className="ml-2">
                 <div className="font-semibold text-lg">
-                  CHAKRA INTERIORS
+                  AQUA TECH
                 </div>
                 
               </div>
@@ -186,7 +186,7 @@ const logo = "https://dummy-testing123.s3.ap-south-1.amazonaws.com/1758698277689
         {/* Bottom Section */}
         <div className="mt-10 border-t border-gray-700 pt-6 text-center text-white-400">
           <p>
-            © 2025  CHAKRA INTERIORS. Developed & Maintained By {""}
+            © 2025  AQUA TECH. Developed & Maintained By {""}
             <a
               href="https://digitner.com" // 👉 replace with your actual company website
               target="_blank"

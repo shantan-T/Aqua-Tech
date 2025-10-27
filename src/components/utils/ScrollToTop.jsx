@@ -29,7 +29,7 @@ export default function ScrollToTop() {
           className="fixed inset-0 bg-white flex items-center justify-center z-[9999]"
         >
           <motion.img
-            src="https://dummy-testing123.s3.ap-south-1.amazonaws.com/1758698277689-Chakra%20Interior.png"
+            src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/54033273-754e-4b5c-b9e0-02d02f6a09b0.png"
             alt="Loading..."
             className="h-20 w-auto"
             initial={{ scale: 0.8, opacity: 0 }}

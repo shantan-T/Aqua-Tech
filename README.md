@@ -1,12 +1,85 @@
-# React + Vite
+# 🌊 Aqua Technologies - Water Treatment Solutions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Professional React.js website for water purification systems and services
 
-Currently, two official plugins are available:
+## 🚀 Quick Start
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+# Install dependencies
+npm install
 
-## Expanding the ESLint configuration
+# Start development server
+npm run dev
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Build for production
+npm run build
+```
+
+## 📋 Project Overview
+
+**Aqua Technologies** is a comprehensive water treatment solutions provider offering:
+- 🏠 **Domestic RO Systems** (10-25 LPH)
+- 🏢 **Commercial Systems** (50-1000 LPH) 
+- 🏭 **Industrial Plants** (500-10,000+ LPH)
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React 19 + Vite
+- **Styling**: Tailwind CSS
+- **Animations**: AOS (Animate On Scroll)
+- **Icons**: Lucide React + Ant Design Icons
+- **State Management**: Redux Toolkit
+- **Routing**: React Router DOM
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # Reusable UI components
+├── pages/              # Page components
+├── hooks/              # Custom React hooks
+├── services/           # API services
+├── utils/              # Helper functions
+└── config/             # Configuration
+```
+
+## 🎨 Features
+
+- ✅ Responsive design
+- ✅ Professional animations
+- ✅ SEO optimized
+- ✅ Fast loading
+- ✅ Mobile-first approach
+- ✅ Accessibility compliant
+
+## 📱 Pages
+
+1. **Home** - Hero section with company overview
+2. **About** - Company history and mission
+3. **Products** - Water treatment systems showcase
+4. **Services** - Professional services offered
+5. **Contact** - Contact information and forms
+
+## 🔧 Development
+
+### Available Scripts
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run lint` - Run ESLint
+- `npm run preview` - Preview production build
+
+### Code Standards
+- ESLint configuration
+- Consistent naming conventions
+- Component-based architecture
+- Clean, maintainable code
+
+## 📞 Contact Information
+
+- **Phone**: +91 8148653159
+- **Email**: csudhakar80@gmail.com
+- **Location**: Vellore, Tamil Nadu
+
+## 📄 License
+
+© 2025 AQUA TECHNOLOGIES. ALL RIGHTS RESERVED.

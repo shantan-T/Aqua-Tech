@@ -1,5 +1,5 @@
 {
-  "name": "DentalCRM-web-app",
+  "name": "aqua-tech-frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -20,6 +20,7 @@
     "@tanstack/react-query": "^5.90.2",
     "@zegocloud/zego-uikit-prebuilt": "^2.15.1",
     "antd": "^5.26.1",
+    "aos": "^2.3.4",
     "dayjs": "^1.11.13",
     "dotenv": "^17.2.1",
     "file-saver": "^2.0.5",
@@ -60,5 +61,18 @@
     "postcss": "^8.5.4",
     "tailwindcss": "^3.4.3",
     "vite": "^6.3.5"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Digitner/aqua-frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Digitner/aqua-frontend/issues"
+  },
+  "homepage": "https://github.com/Digitner/aqua-frontend#readme"
 }
