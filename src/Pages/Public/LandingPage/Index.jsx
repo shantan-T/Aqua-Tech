@@ -195,74 +195,7 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-16" data-aos="fade-up">
-            <div 
-              className="inline-block bg-blue-100 border-2 border-blue-300 rounded-lg px-6 py-3 cursor-pointer hover:bg-blue-200 hover:border-blue-400 transition-all duration-300 mb-4"
-              onClick={() => alert('Read what our satisfied customers have to say!')}
-            >
-              <h2 className="text-2xl md:text-3xl text-gray-900">Testimonials</h2>
-            </div>
-            <p className="text-3xl md:text-4xl text-gray-600 font-bold mb-1">What Our Customers Say</p>
-            <p className="text-sm text-gray-500">Trusted by thousands across India</p>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="100">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold mr-4">R</div>
-                <div>
-                  <h4 className="font-bold text-gray-900">Rajesh Kumar</h4>
-                  <p className="text-sm text-gray-600">Homeowner, Chennai</p>
-                </div>
-              </div>
-              <div className="flex mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-yellow-400">★</span>
-                ))}
-              </div>
-              <p className="text-gray-700 text-sm mb-4">"Excellent product and service! The RO system installed by Aqua Technologies has been working perfectly for 2 years. Water quality is superb and the maintenance service is prompt."</p>
-              <p className="text-xs text-blue-600 font-semibold">Compact RO System</p>
-            </div>
-
-            <div className="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="200">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-white font-bold mr-4">P</div>
-                <div>
-                  <h4 className="font-bold text-gray-900">Dr. Priya Sharma</h4>
-                  <p className="text-sm text-gray-600">Hospital Administrator, Mumbai</p>
-                </div>
-              </div>
-              <div className="flex mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-yellow-400">★</span>
-                ))}
-              </div>
-              <p className="text-gray-700 text-sm mb-4">"We installed a 500 LPH commercial system for our hospital. The quality is outstanding and the automated features make it very convenient. Highly recommended!"</p>
-              <p className="text-xs text-green-600 font-semibold">Commercial RO System</p>
-            </div>
-
-            <div className="bg-gray-50 rounded-2xl p-6" data-aos="fade-up" data-aos-delay="300">
-              <div className="flex items-center mb-4">
-                <div className="w-12 h-12 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold mr-4">A</div>
-                <div>
-                  <h4 className="font-bold text-gray-900">Amit Patel</h4>
-                  <p className="text-sm text-gray-600">Manufacturing Unit, Ahmedabad</p>
-                </div>
-              </div>
-              <div className="flex mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="text-yellow-400">★</span>
-                ))}
-              </div>
-              <p className="text-gray-700 text-sm mb-4">"The industrial RO plant has significantly improved our production quality. The team is very professional and the after-sales support is excellent."</p>
-              <p className="text-xs text-purple-600 font-semibold">Industrial RO Plant</p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Why Choose Us Section */}
       <section className="py-20 bg-gray-50">
