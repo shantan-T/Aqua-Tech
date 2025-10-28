@@ -111,19 +111,19 @@ const AboutPage = () => {
         <section className="py-20 bg-gray-50">
           <div className="px-6">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-              <div ref={valuesRef} className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 scroll-animate scroll-animate-delay-1 ${valuesVisible ? 'visible' : ''}`}>
+              <div ref={valuesRef} className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-1 ${valuesVisible ? 'visible' : ''}`}>
                 <h3 className="text-2xl font-bold text-black mb-4">Our Mission</h3>
                 <p className="text-gray-700 leading-relaxed">
                   To provide sustainable, innovative water treatment solutions using cutting-edge purification technology, ensuring access to safe, pure drinking water across India.
                 </p>
               </div>
-              <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 scroll-animate scroll-animate-delay-2 ${valuesVisible ? 'visible' : ''}`}>
+              <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-2 ${valuesVisible ? 'visible' : ''}`}>
                 <h3 className="text-2xl font-bold text-black mb-4">Our Vision</h3>
                 <p className="text-gray-700 leading-relaxed">
                   To be India's most trusted water treatment company, creating a sustainable future and providing access to world-class purification solutions.
                 </p>
               </div>
-              <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 scroll-animate scroll-animate-delay-3 ${valuesVisible ? 'visible' : ''}`}>
+              <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-3 ${valuesVisible ? 'visible' : ''}`}>
                 <h3 className="text-2xl font-bold text-black mb-4">
                   Engineering Excellence
                 </h3>
@@ -262,7 +262,7 @@ const AboutPage = () => {
             </div>
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-1 ${facilitiesVisible ? 'visible' : ''}`}>
+              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-1 ${facilitiesVisible ? 'visible' : ''}`}>
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop" 
@@ -276,7 +276,7 @@ const AboutPage = () => {
                 </div>
               </div>
               
-              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-2 ${facilitiesVisible ? 'visible' : ''}`}>
+              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-2 ${facilitiesVisible ? 'visible' : ''}`}>
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src="https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600&h=400&fit=crop" 
@@ -290,7 +290,7 @@ const AboutPage = () => {
                 </div>
               </div>
               
-              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 scroll-animate scroll-animate-delay-3 ${facilitiesVisible ? 'visible' : ''}`}>
+              <div className={`bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-3 ${facilitiesVisible ? 'visible' : ''}`}>
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop" 

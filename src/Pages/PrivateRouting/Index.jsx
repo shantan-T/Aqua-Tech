@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { LoadingOutlined } from "@ant-design/icons";
 import { Route, Routes, useLocation, useNavigate } from "react-router-dom";
 import PageNotFound from "../PageNotFound/Index";
-import ScrollToTop from "../../Component/ScrollToTop";
+import ScrollToTop from "../../components/utils/ScrollToTop";
 
 
 const Index = () => {

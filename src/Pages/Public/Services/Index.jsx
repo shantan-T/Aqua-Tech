@@ -3,6 +3,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 import FloatingContactButtons from '../Contact/Components/FloatingContactButtons';
 import Navbar from '../../../components/layout/Navbar';
+import Counter from '../../../components/shared/Counter';
 
 export default function Index() {
   useEffect(() => {
@@ -43,7 +44,7 @@ export default function Index() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6" data-aos="fade-left" data-aos-delay="200">
               <div className="text-center bg-blue-50 rounded-2xl p-6" data-aos="zoom-in" data-aos-delay="300">
-                <div className="text-4xl font-bold text-blue-600 mb-2">1000+</div>
+                <div className="text-4xl font-bold text-blue-600 mb-2"><Counter endValue={1000} /></div>
                 <p className="text-gray-700 font-semibold">Installations</p>
               </div>
               <div className="text-center bg-blue-50 rounded-2xl p-6" data-aos="zoom-in" data-aos-delay="400">
@@ -51,7 +52,7 @@ export default function Index() {
                 <p className="text-gray-700 font-semibold">Support</p>
               </div>
               <div className="text-center bg-blue-50 rounded-2xl p-6" data-aos="zoom-in" data-aos-delay="500">
-                <div className="text-4xl font-bold text-blue-600 mb-2">15+</div>
+                <div className="text-4xl font-bold text-blue-600 mb-2"><Counter endValue={15} /></div>
                 <p className="text-gray-700 font-semibold">Years Experience</p>
               </div>
             </div>

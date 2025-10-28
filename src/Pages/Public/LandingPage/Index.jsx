@@ -131,7 +131,7 @@ export default function Index() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow scroll-animate scroll-animate-delay-1 ${productsVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-1 ${productsVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
@@ -151,7 +151,7 @@ export default function Index() {
               </button>
             </div>
 
-            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow scroll-animate scroll-animate-delay-2 ${productsVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-2 ${productsVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-green-600" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
@@ -171,7 +171,7 @@ export default function Index() {
               </button>
             </div>
 
-            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow scroll-animate scroll-animate-delay-3 ${productsVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 scroll-animate scroll-animate-delay-3 ${productsVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-purple-600" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
@@ -211,7 +211,7 @@ export default function Index() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-1 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-1 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
@@ -220,7 +220,7 @@ export default function Index() {
               <h4 className="font-bold text-gray-900 mb-2">15+ Years of Excellence</h4>
               <p className="text-gray-600 text-sm">Decade of proven track record in water treatment</p>
             </div>
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-2 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-2 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
@@ -229,7 +229,7 @@ export default function Index() {
               <h4 className="font-bold text-gray-900 mb-2">Certified Quality</h4>
               <p className="text-gray-600 text-sm">BIS, WHO, and NABL certified products and services</p>
             </div>
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-3 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-3 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
@@ -238,7 +238,7 @@ export default function Index() {
               <h4 className="font-bold text-gray-900 mb-2">Pan-India Presence</h4>
               <p className="text-gray-600 text-sm">Customers across 25+ states in India</p>
             </div>
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-4 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-4 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zm4 18v-6h2.5l-2.54-7.63A2.996 2.996 0 0 0 17.06 7H16c-.8 0-1.54.37-2.01.99L12 10l-1.99-2.01A2.99 2.99 0 0 0 8 7H6.94c-1.4 0-2.59.93-2.9 2.37L1.5 16H4v6h2v-6h2.5l2-8H12l2 8h2.5v6h2z"/>
@@ -247,7 +247,7 @@ export default function Index() {
               <h4 className="font-bold text-gray-900 mb-2">Expert Team</h4>
               <p className="text-gray-600 text-sm">Highly trained technicians and water treatment specialists</p>
             </div>
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-5 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-5 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12,1C18.1,1 23,5.9 23,12C23,18.1 18.1,23 12,23C5.9,23 1,18.1 1,12C1,5.9 5.9,1 12,1M12,6A1,1 0 0,0 11,7V12.41L15.18,14.5A1,1 0 0,0 16.18,12.68L12.5,10.85V7A1,1 0 0,0 12,6Z"/>
@@ -256,7 +256,7 @@ export default function Index() {
               <h4 className="font-bold text-gray-900 mb-2">24/7 Support</h4>
               <p className="text-gray-600 text-sm">Round-the-clock customer service and emergency support</p>
             </div>
-            <div className={`bg-white rounded-2xl p-6 shadow-lg scroll-animate scroll-animate-delay-6 ${whyChooseVisible ? 'visible' : ''}`}>
+            <div className={`bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl hover:bg-blue-50 transition-all duration-300 scroll-animate scroll-animate-delay-6 ${whyChooseVisible ? 'visible' : ''}`}>
               <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-700 rounded-full flex items-center justify-center mb-4">
                 <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
